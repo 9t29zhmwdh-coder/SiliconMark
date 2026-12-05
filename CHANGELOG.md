@@ -5,6 +5,16 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [1.1.7] - 2026-12-05
+
+### Changed
+
+Dependency and CI updates merged since v1.1.6, each with green checks:
+
+- security(deps): verwundbare Pakete aus den Dependabot-Warnungen anheben (#64)
+
+---
+
 ## [1.1.6] - 2026-10-12
 
 ### Changed
