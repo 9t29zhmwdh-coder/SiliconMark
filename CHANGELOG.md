@@ -5,6 +5,19 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [1.1.8] - 2026-12-06
+
+### Changed
+
+Dependency and CI updates merged since v1.1.7, each with green checks:
+
+- ci(dependabot): monatlich und gruppiert (#67)
+- chore(ci): bump the actions group across 1 directory with 5 updates (#54)
+- chore(deps): Python-Abhaengigkeiten mit Hashes aktualisieren (#68)
+- chore(deps): Python-Abhaengigkeiten komplett aktualisieren (#69)
+
+---
+
 ## [1.1.7] - 2026-12-05
 
 ### Changed
